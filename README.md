@@ -1,4 +1,4 @@
-# analyze-linkedin-jd
+# analyze-linkedin-jd-skill
 
 Codex skill for batch LinkedIn JD analysis, strict fit scoring, salary tracking, availability checks, and XLSX reporting.
 
