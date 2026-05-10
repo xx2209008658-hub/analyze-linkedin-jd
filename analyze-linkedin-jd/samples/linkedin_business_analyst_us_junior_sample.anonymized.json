@@ -1,0 +1,793 @@
+{
+  "generated_at": "2026-05-09",
+  "filters": {
+    "keywords": "Business Analyst",
+    "location": "United States",
+    "seniority": "junior / entry-level",
+    "work_mode": "any"
+  },
+  "sample_notice": "Anonymized public sample generated from a real report shape. Company names, links, local paths, and applicant-identifying details were replaced with example values.",
+  "resume_evidence_status": "Anonymized sample resume evidence. Replace with user-provided resume/background before real analysis.",
+  "resume_evidence_summary": "Sample applicant has analytics coursework, SQL/Python exposure, customer-facing operations experience, and process-improvement examples. This is synthetic/anonymized evidence for demonstrating the report schema only.",
+  "jobs": [
+    {
+      "job_id": "1",
+      "status": "analyzed",
+      "job_title": "Entry Level Business Analyst",
+      "company": "SampleTech Cloud",
+      "location": "South Jordan, UT",
+      "work_mode": "onsite/unknown",
+      "seniority": "entry-level",
+      "employment_type": "full-time",
+      "deadline": "Not disclosed",
+      "fit_score": 69,
+      "recommendation": "55-69: Partial fit, apply only if company/location is strong",
+      "role_type": "business analysis / operations",
+      "must_have": [
+        "Business analysis fundamentals",
+        "Requirement gathering",
+        "Process documentation",
+        "Stakeholder communication"
+      ],
+      "nice_to_have": [
+        "Technology/SaaS interest",
+        "Data analysis exposure"
+      ],
+      "inferred_signals": [
+        "Good junior target because title is explicitly entry-level",
+        "Likely values structured communication and documentation"
+      ],
+      "match_points": [
+        "sample retail bank retail banking KPI analysis and customer acquisition process support -> matches business process and operations analysis",
+        "Game operations registration-process optimization reducing wait time by 15% -> concrete process improvement evidence",
+        "MS analytics program + Python/SQL/data visualization -> supports analytical BA positioning"
+      ],
+      "gaps": [
+        "SaaS / IT product context is not explicit on resume -> compensate by framing MSBA, SQL/Python and digital banking adoption experience as technology-adjacent",
+        "Formal requirements documentation is not named -> add a BA project bullet using process documentation language if truthful"
+      ],
+      "application_advice": [
+        "Apply only if South Jordan/onsite feasibility is strong or the role supports relocation/flexibility.",
+        "Tailor toward operations + analytics BA, using banking KPI analysis and the 15% process-improvement story.",
+        "Clarify SaaS/product exposure through MSBA, SQL/Python, and digital banking adoption rather than claiming direct SaaS experience."
+      ],
+      "resume_bullet_directions": [
+        "Analyzed retail banking KPIs and customer acquisition workflow to support branch-level business optimization.",
+        "Optimized event registration workflow and reduced average participant wait time by 15% through process redesign."
+      ],
+      "networking_angles": [
+        "Contact an SampleTech Cloud BA or operations analyst and ask which workflows, metrics, and internal systems entry-level analysts support first"
+      ],
+      "notes": "Partial fit under strict scoring: strong analytics/process evidence, but onsite feasibility and SaaS/IT product context are unverified.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-01",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Checked LinkedIn-visible text and public SampleTech Cloud/TA/Indeed/ZipRecruiter pages; no exact employer-provided salary was visible. Glassdoor estimate was ignored by rule. Reference: https://example.com/external-sources/sample-salary-01",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "2",
+      "status": "analyzed",
+      "job_title": "Associate Business Analyst - Client Success",
+      "company": "Example Client Platform",
+      "location": "Remote, United States",
+      "work_mode": "remote",
+      "seniority": "entry-level/associate",
+      "employment_type": "full-time",
+      "deadline": "Not disclosed",
+      "fit_score": 74,
+      "recommendation": "70-84: Good fit, apply after tailoring resume",
+      "role_type": "business analysis / client success",
+      "must_have": [
+        "Client-facing communication",
+        "Requirement discovery",
+        "Problem solving",
+        "Business process understanding"
+      ],
+      "nice_to_have": [
+        "SaaS implementation",
+        "Customer success",
+        "HR/global mobility domain interest"
+      ],
+      "inferred_signals": [
+        "Remote associate role may reward clear written communication",
+        "Client Success angle means BA + customer-facing support"
+      ],
+      "match_points": [
+        "sample retail bank wealth management support for client-facing clients -> client-facing communication evidence",
+        "sample retail bank personal finance consulting and mobile banking guidance -> user support and digital adoption evidence",
+        "Finance background + fluent English -> useful for client-facing business communication"
+      ],
+      "gaps": [
+        "SaaS implementation / HR mobility domain is not visible -> position banking digital adoption and structured client consultation as transferable",
+        "Need stronger requirement-discovery wording -> convert client consultation bullets into needs analysis / solution recommendation language"
+      ],
+      "application_advice": [
+        "Apply after tailoring the resume toward client-facing BA / client success analysis.",
+        "Lead with banking client consultation, digital adoption guidance, branch performance analysis, and fluent English.",
+        "Prepare a story about translating a client need into a service or workflow recommendation."
+      ],
+      "resume_bullet_directions": [
+        "Advised retail banking clients on financial products and digital banking workflows, translating client needs into actionable service recommendations.",
+        "Supported customer acquisition and wealth-management initiatives by analyzing branch performance data and client engagement patterns."
+      ],
+      "networking_angles": [
+        "Ask an Example Client Platform Client Success analyst how much of the role is requirements gathering versus customer support and implementation coordination"
+      ],
+      "notes": "Good fit under strict scoring: remote and client-facing evidence are strong, but SaaS implementation and HR/global mobility domain are not direct.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-02",
+      "salary": "$62,000 - $70,000 per year",
+      "salary_source": "Public job board",
+      "salary_confidence": "medium",
+      "salary_notes": "Matched Example Client Platform Associate Business Analyst - Client Success public postings with the same title/company. Public pages show Plano/Lakewood hybrid rather than the earlier report location, so confidence is medium. Source: https://example.com/external-sources/sample-salary-02",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "3",
+      "status": "analyzed",
+      "job_title": "Entry Level Business Analyst",
+      "company": "Sample Process Consulting",
+      "location": "Remote, NY / United States",
+      "work_mode": "remote",
+      "seniority": "entry-level",
+      "employment_type": "full-time",
+      "deadline": "Not disclosed",
+      "fit_score": 79,
+      "recommendation": "70-84: Good fit, apply after tailoring resume",
+      "role_type": "business analysis / consulting",
+      "must_have": [
+        "Process analysis",
+        "Business process flow diagrams",
+        "Documentation",
+        "Stakeholder communication"
+      ],
+      "nice_to_have": [
+        "Consulting mindset",
+        "Workflow improvement",
+        "Presentation skills"
+      ],
+      "inferred_signals": [
+        "JD snippet emphasizes creating process flow diagrams and finding bottlenecks",
+        "Consulting role likely values structured client communication"
+      ],
+      "match_points": [
+        "Investment banking pitch books and financing proposals -> strong documentation and structured recommendation evidence",
+        "Due diligence and financial statement analysis -> analytical consulting-style evidence",
+        "Event registration process optimization reducing wait time by 15% -> direct workflow improvement story"
+      ],
+      "gaps": [
+        "Business process flow diagram / BPMN is not explicit -> add a truthful project bullet if you used process maps, or prepare a sample process map portfolio artifact",
+        "Consulting client delivery is adjacent but not explicit -> frame IB proposal work as client-ready advisory material"
+      ],
+      "application_advice": [
+        "Prioritize this role, but apply after adding truthful process-analysis and documentation language to the resume.",
+        "Use investment banking proposal work, due diligence, and the 15% registration process improvement as the anchor stories.",
+        "Prepare a small process-map or requirements-document sample if you can do so truthfully."
+      ],
+      "resume_bullet_directions": [
+        "Prepared client-facing financing proposals and market analyses by synthesizing financial statements, comparable transactions, and industry research.",
+        "Redesigned event registration workflow and reduced average wait time by 15%, improving participant experience and operational throughput."
+      ],
+      "networking_angles": [
+        "Ask a Sample Process Consulting analyst what deliverables entry-level BAs create: process maps, requirements docs, client decks, or KPI reports"
+      ],
+      "notes": "Good fit under strict scoring: strongest consulting/process match, but 85+ is capped because process mapping/BPMN and direct BA deliverables are not explicit.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-03",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Exact current LinkedIn sample did not expose salary. Other Sample Process Consulting BA salary pages were similar but not reliably the same posting, so no salary was copied.",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "4",
+      "status": "analyzed",
+      "job_title": "Business Analyst",
+      "company": "Example Logistics Systems",
+      "location": "Torrance, CA",
+      "work_mode": "onsite/unknown",
+      "seniority": "entry-level",
+      "employment_type": "full-time",
+      "deadline": "Not disclosed",
+      "fit_score": 60,
+      "recommendation": "55-69: Partial fit, apply only if company/location is strong",
+      "role_type": "business analysis / logistics or operations systems",
+      "must_have": [
+        "Business analysis",
+        "Operational process understanding",
+        "Cross-functional communication",
+        "Documentation"
+      ],
+      "nice_to_have": [
+        "Logistics/supply chain interest",
+        "Systems analysis",
+        "International business exposure"
+      ],
+      "inferred_signals": [
+        "Example Logistics Systems is logistics-oriented, so BA work may involve operations workflows and systems",
+        "Onsite California role may require location fit"
+      ],
+      "match_points": [
+        "Game event operations internship involved logistics and material coordination -> relevant operations workflow evidence",
+        "Student international exchange leadership -> cross-department coordination evidence",
+        "Banking KPI analysis -> transferable operations reporting evidence"
+      ],
+      "gaps": [
+        "Logistics / supply chain domain is limited to event operations rather than enterprise logistics -> confirm domain expectations before heavy tailoring",
+        "Onsite Torrance fit is unknown -> verify location and work authorization constraints"
+      ],
+      "application_advice": [
+        "Apply only if Torrance/onsite feasibility and logistics interest are strong.",
+        "Network first to confirm whether the role is logistics workflow, internal systems, customer operations, or reporting focused.",
+        "If applying, lead with event logistics coordination, branch KPI reporting, and process improvement rather than finance/trading."
+      ],
+      "resume_bullet_directions": [
+        "Coordinated logistics and materials for a large-scale TCG event while resolving operational issues across onsite teams.",
+        "Analyzed branch-level banking KPIs to support operational improvements and customer acquisition decisions."
+      ],
+      "networking_angles": [
+        "Ask Example Logistics Systems employees whether this BA role supports logistics workflows, internal systems, customer operations, or reporting"
+      ],
+      "notes": "Partial fit under strict scoring: operations evidence exists, but logistics domain and Torrance onsite feasibility are meaningful risks.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-04",
+      "salary": "$56,000 - $85,000 a year",
+      "salary_source": "LinkedIn",
+      "salary_confidence": "high",
+      "salary_notes": "Exact LinkedIn job page includes base salary text; Indeed/ZipRecruiter public postings corroborate. JD notes entry-level positions expected $56,000-$65,000 annually and junior-to-senior positions $70,000-$85,000 annually. Source: https://example.com/jobs/sample-business-analyst-04",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "5",
+      "status": "analyzed",
+      "job_title": "Entry Level Business Analyst",
+      "company": "Sample Staffing Marketplace",
+      "location": "United States",
+      "work_mode": "unknown",
+      "seniority": "entry-level",
+      "employment_type": "full-time/contract unknown",
+      "deadline": "Not disclosed",
+      "fit_score": 58,
+      "recommendation": "55-69: Partial fit, apply only if company/location is strong",
+      "role_type": "business analysis / IT staffing",
+      "must_have": [
+        "Business requirements",
+        "Data/process analysis",
+        "Documentation",
+        "Communication"
+      ],
+      "nice_to_have": [
+        "SQL",
+        "Agile/Scrum",
+        "Jira",
+        "UAT"
+      ],
+      "inferred_signals": [
+        "Sample Staffing Marketplace reposts may represent staffing/vendor roles and require extra verification",
+        "Entry-level title fits target but details should be checked carefully"
+      ],
+      "match_points": [
+        "SQL/Python/data visualization skills -> matches IT/data BA keywords",
+        "Banking KPI analysis and quantitative backtesting -> data analysis evidence",
+        "IB proposal and due diligence materials -> documentation evidence"
+      ],
+      "gaps": [
+        "Jira, Agile/Scrum and UAT are not visible -> avoid claiming them unless true; learn vocabulary for interviews",
+        "Staffing/repost risk is high -> verify employer, contract type and any training/fee requirements"
+      ],
+      "application_advice": [
+        "Apply only after verifying original employer, client company, contract type, pay range, and whether training or placement fees are involved.",
+        "Use this as a keyword-learning target for IT BA language: requirements, SQL, UAT, Agile, Jira.",
+        "Do not spend deep tailoring time until the role is confirmed transparent and legitimate."
+      ],
+      "resume_bullet_directions": [
+        "Used Python and market/financial datasets to backtest trading strategies and support risk-controlled portfolio decisions.",
+        "Built analysis materials from financial statements, market data, and comparable transactions to support client-facing recommendations."
+      ],
+      "networking_angles": [
+        "Ask the Sample Staffing Marketplace recruiter for client company, pay range, contract status, technology stack and whether the role is truly entry-level"
+      ],
+      "notes": "Partial fit under strict scoring: SQL/Python and documentation evidence help, but Sample Staffing Marketplace repost/staffing risk and missing Agile/Jira/UAT evidence cap the score.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-05",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "No exact salary found for the sampled LinkedIn/Sample Staffing Marketplace posting. Other Sample Staffing Marketplace entry-level BA postings showed pay, but they were different clients/locations or closed postings, so they were not used.",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "6",
+      "status": "analyzed",
+      "job_title": "Associate Business Analyst",
+      "company": "Example Operations Partner",
+      "location": "United States",
+      "work_mode": "unknown",
+      "seniority": "entry-level/associate",
+      "employment_type": "full-time",
+      "deadline": "Not disclosed",
+      "fit_score": 72,
+      "recommendation": "70-84: Good fit, apply after tailoring resume",
+      "role_type": "business analysis",
+      "must_have": [
+        "Analytical thinking",
+        "Requirements support",
+        "Business process documentation",
+        "Communication"
+      ],
+      "nice_to_have": [
+        "Data reporting",
+        "Excel/SQL",
+        "Project coordination"
+      ],
+      "inferred_signals": [
+        "Associate BA title is aligned with early-career BA track",
+        "Likely values broad BA fundamentals over deep specialization"
+      ],
+      "match_points": [
+        "Finance + MS analytics program path -> strong broad analytical foundation",
+        "sample retail bank data analysis of retail banking business indicators -> data reporting evidence",
+        "Student international exchange leadership -> project coordination and stakeholder communication evidence"
+      ],
+      "gaps": [
+        "Specific BA domain is unclear -> tailor after getting more JD detail",
+        "Requirements support language is not explicit -> reframe proposal/due diligence and process work as requirement/problem clarification"
+      ],
+      "application_advice": [
+        "Apply after tailoring a general BA resume built around MSBA, banking KPI analysis, documentation, and project coordination.",
+        "Ask recruiter for domain, tool stack, and whether the role is internal operations, client delivery, or reporting focused.",
+        "Reframe proposal/due diligence and process work as problem clarification and stakeholder-ready documentation."
+      ],
+      "resume_bullet_directions": [
+        "Analyzed retail banking performance indicators and summarized insights to support branch-level business optimization.",
+        "Coordinated cross-department international exchange programs and improved student participation through optimized outreach processes."
+      ],
+      "networking_angles": [
+        "Ask Example Operations Partner recruiter whether the associate BA role is internal operations, client delivery, or data/reporting focused"
+      ],
+      "notes": "Good fit under strict scoring: broad BA evidence is good, but the role domain and specific BA deliverables remain unclear.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-06",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Exact LinkedIn posting was visible but did not include exact salary, pay range, or hourly rate. It only showed role details and contract/staffing context. Source: https://example.com/jobs/sample-business-analyst-06",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "7",
+      "status": "analyzed",
+      "job_title": "Junior Business Analyst",
+      "company": "Sample Education Nonprofit",
+      "location": "United States",
+      "work_mode": "remote/unknown",
+      "seniority": "junior",
+      "employment_type": "full-time",
+      "deadline": "Not disclosed",
+      "fit_score": 68,
+      "recommendation": "55-69: Partial fit, apply only if company/location is strong",
+      "role_type": "business analysis / nonprofit or education operations",
+      "must_have": [
+        "Junior BA fundamentals",
+        "Stakeholder communication",
+        "Process or program analysis",
+        "Documentation"
+      ],
+      "nice_to_have": [
+        "Nonprofit/education interest",
+        "Data reporting",
+        "Program operations"
+      ],
+      "inferred_signals": [
+        "Junior title fits target strongly",
+        "Organization context may value mission alignment and communication"
+      ],
+      "match_points": [
+        "Student international exchange leadership -> education/program coordination and stakeholder management evidence",
+        "Game event operations and registration optimization -> program operations and process improvement evidence",
+        "Excel/Python/SQL/data visualization -> reporting capacity"
+      ],
+      "gaps": [
+        "Nonprofit/education mission alignment is not explicit beyond campus leadership -> add a short motivation line if genuine",
+        "Program impact metrics are limited -> quantify student participation or event scale if available"
+      ],
+      "application_advice": [
+        "Apply only if the mission/program context is genuinely attractive.",
+        "Tailor around student international exchange leadership, event operations, and data reporting capacity.",
+        "Add a verified metric for student participation or event scale if available."
+      ],
+      "resume_bullet_directions": [
+        "Led college-level international exchange initiatives by coordinating resources across departments and improving student engagement.",
+        "Analyzed program or event workflow issues and implemented process improvements that reduced participant wait time by 15%."
+      ],
+      "networking_angles": [
+        "Ask whether this junior BA supports program data, stakeholder requirements, process documentation, or operational reporting"
+      ],
+      "notes": "Partial fit under strict scoring: junior title and program operations evidence help, but nonprofit/education mission fit and program metrics are limited.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-07",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Exact LinkedIn posting mentions a competitive salary and benefits package, but no exact salary/range/hourly amount was visible. Source: https://example.com/jobs/sample-business-analyst-07",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "8",
+      "status": "analyzed",
+      "job_title": "Business Analyst",
+      "company": "Example Tech Training Co",
+      "location": "United States",
+      "work_mode": "unknown",
+      "seniority": "entry-level",
+      "employment_type": "full-time/unknown",
+      "deadline": "Not disclosed",
+      "fit_score": 55,
+      "recommendation": "55-69: Partial fit, apply only if company/location is strong",
+      "role_type": "business analysis / IT training or consulting",
+      "must_have": [
+        "Business analysis basics",
+        "Documentation",
+        "Communication",
+        "Analytical problem solving"
+      ],
+      "nice_to_have": [
+        "IT BA exposure",
+        "Agile/Scrum",
+        "SQL",
+        "UAT"
+      ],
+      "inferred_signals": [
+        "Entry-level visibility makes it relevant, but source should be verified for employer quality",
+        "May be training/staffing adjacent"
+      ],
+      "match_points": [
+        "SQL/Python/data visualization and MSBA background -> relevant to IT/data BA screening",
+        "Banking digital transformation and mobile banking adoption -> technology-adjacent user workflow evidence",
+        "IB proposal materials -> documentation and structured analysis evidence"
+      ],
+      "gaps": [
+        "Agile/Jira/UAT not visible -> do not overclaim; add training only if completed",
+        "Training/staffing risk requires verification before investing effort"
+      ],
+      "application_advice": [
+        "Network first; verify whether this is a genuine job, training pipeline, contract role, or placement program.",
+        "Avoid any role that asks candidates to pay for training or placement.",
+        "If transparent, use an IT BA resume version focused on SQL, requirements, digital banking, and documentation."
+      ],
+      "resume_bullet_directions": [
+        "Guided customers through mobile banking workflows, improving digital branch adoption and customer operating experience.",
+        "Integrated macroeconomic, company financial, and technical indicators in Python-based backtesting for investment decision support."
+      ],
+      "networking_angles": [
+        "Ask whether the role is internal, client-facing, contract, or training-to-placement, and whether fees are involved"
+      ],
+      "notes": "Partial fit under strict scoring: IT/data BA skills overlap exists, but training/staffing-model risk and missing Agile/Jira/UAT evidence keep this near the lower bound.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-08",
+      "salary": "$50.00/hr - $65.00/hr",
+      "salary_source": "LinkedIn",
+      "salary_confidence": "high",
+      "salary_notes": "Exact LinkedIn job page exposes the base pay range and description pay rate. Source: https://example.com/jobs/sample-business-analyst-08",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "9",
+      "status": "analyzed",
+      "job_title": "Entry Level Business/Data Analyst",
+      "company": "Sample Analytics Staffing",
+      "location": "United States",
+      "work_mode": "unknown",
+      "seniority": "entry-level",
+      "employment_type": "full-time/unknown",
+      "deadline": "Not disclosed",
+      "fit_score": 79,
+      "recommendation": "70-84: Good fit, apply after tailoring resume",
+      "role_type": "business analysis / data analysis",
+      "must_have": [
+        "Business analysis",
+        "Data analysis",
+        "Excel/SQL or reporting tools",
+        "Requirements and documentation"
+      ],
+      "nice_to_have": [
+        "BI dashboards",
+        "Python",
+        "Agile/Scrum",
+        "UAT"
+      ],
+      "inferred_signals": [
+        "Business/Data hybrid is good for entry-level candidates with analytics projects",
+        "Likely screens for tool keywords"
+      ],
+      "match_points": [
+        "MS analytics program + Python/SQL/data visualization -> direct Business/Data Analyst fit",
+        "sample retail bank KPI analysis and analytics project backtesting -> concrete data analysis evidence",
+        "Finance background and financial modeling -> strong business context for analytics"
+      ],
+      "gaps": [
+        "BI dashboard tool is not named beyond data visualization -> specify Tableau/Power BI only if true",
+        "Agile/UAT not visible -> keep those as learning keywords, not claimed experience"
+      ],
+      "application_advice": [
+        "Prioritize this role after tailoring a Business/Data Analyst resume.",
+        "Lead with MS analytics program, SQL/Python, KPI analysis, financial modeling, and Python backtesting.",
+        "Clarify dashboard tools truthfully; do not claim Tableau/Power BI unless accurate."
+      ],
+      "resume_bullet_directions": [
+        "Built Python-based statistical backtests using macroeconomic data, company financials, and technical indicators to support risk-controlled trading decisions.",
+        "Analyzed retail banking KPIs and branch performance data to identify business optimization opportunities."
+      ],
+      "networking_angles": [
+        "Ask recruiter whether the role is more SQL/reporting, requirements gathering, dashboarding, or client-facing analysis"
+      ],
+      "notes": "Good fit under strict scoring: best data-oriented match, but 85+ is capped because role details, work mode, BI dashboard tool evidence, and Agile/UAT evidence are incomplete.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-09",
+      "salary": "$54K - $60K/yr",
+      "salary_source": "Public job board",
+      "salary_confidence": "medium",
+      "salary_notes": "Matched public ZipRecruiter listing for Sample Analytics Staffing Entry Level Business/Data Analyst with the same company/title and nationwide/willing-to-relocate description; the matched page may expire, so confidence is medium. Source: https://example.com/external-sources/sample-salary-09",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "10",
+      "status": "analyzed",
+      "job_title": "Junior Business Analyst",
+      "company": "Example IT Services",
+      "location": "Concord, CA",
+      "work_mode": "onsite/unknown",
+      "seniority": "junior",
+      "employment_type": "full-time/unknown",
+      "deadline": "Not disclosed",
+      "fit_score": 50,
+      "recommendation": "40-54: Weak fit, save for later unless there is a referral",
+      "role_type": "business analysis / staffing or consulting",
+      "must_have": [
+        "Business analysis basics",
+        "Documentation",
+        "Communication",
+        "Analytical thinking"
+      ],
+      "nice_to_have": [
+        "IT project exposure",
+        "SQL",
+        "Agile/Scrum",
+        "UAT"
+      ],
+      "inferred_signals": [
+        "Junior title fits the target",
+        "Staffing/consulting context and onsite location should be checked before investing time"
+      ],
+      "match_points": [
+        "SQL/Python/data visualization -> partial IT/data BA keyword match",
+        "Financial modeling, proposals and due diligence -> analytical documentation evidence",
+        "Process improvement and operations coordination -> transferable BA evidence"
+      ],
+      "gaps": [
+        "Concord onsite fit and staffing/client model are unclear",
+        "Jira/UAT/Agile not visible -> avoid overclaiming",
+        "Junior title fits, but role quality needs verification"
+      ],
+      "application_advice": [
+        "Save for later unless there is a referral or the recruiter confirms a transparent client, pay range, contract type, and onsite expectations.",
+        "Do not spend deep tailoring time until the role quality is verified.",
+        "If applying later, use an IT/data BA resume version and avoid overclaiming Agile/Jira/UAT."
+      ],
+      "resume_bullet_directions": [
+        "Documented financial analysis and client-facing financing recommendations through pitch books and proposal materials.",
+        "Used Python and SQL-ready analytical skills to support data-driven investment and banking analysis."
+      ],
+      "networking_angles": [
+        "Ask Example IT Services recruiter for client name, technology stack, contract type, pay range and onsite expectations"
+      ],
+      "notes": "Weak fit under strict scoring: skills overlap exists, but Concord onsite uncertainty plus staffing/client-model risk make this a low-priority backup.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-10",
+      "salary": "USD 50,000 - 70,000",
+      "salary_source": "Public job board",
+      "salary_confidence": "medium",
+      "salary_notes": "Matched JobLeads public posting for Example IT Services Junior Business Analyst with the same company/title and United States/multiple-location context; source location differs from the earlier report location, so confidence is medium. Source: https://example.com/external-sources/sample-salary-10",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "open",
+      "status_source": "LinkedIn",
+      "status_confidence": "medium",
+      "availability_notes": "LinkedIn-visible job record had no retained closed/expired/no-longer-accepting text. No application deadline was displayed, so deadline is Not disclosed."
+    },
+    {
+      "job_id": "11",
+      "status": "skipped",
+      "skip_reason": "seniority_mismatch",
+      "job_title": "Entry Level Business Analyst",
+      "company": "Sample Aviation Services",
+      "location": "Cleveland, OH",
+      "work_mode": "onsite/unknown",
+      "seniority": "mid-senior",
+      "deadline": "Not disclosed",
+      "notes": "LinkedIn listing metadata showed Mid-Senior level despite entry-level title.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-11",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Skipped row from prior filtering; no exact salary retained from visible source data.",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "unknown",
+      "status_source": "Unknown",
+      "status_confidence": "none",
+      "availability_notes": "Skipped for user-preference filtering before deep availability verification; no deadline was retained from visible source data."
+    },
+    {
+      "job_id": "12",
+      "status": "skipped",
+      "skip_reason": "closed_or_expired",
+      "job_title": "Business Analyst Entry Level",
+      "company": "Example Talent Program",
+      "location": "United States",
+      "work_mode": "unknown",
+      "seniority": "entry-level",
+      "deadline": "Not disclosed",
+      "notes": "LinkedIn page/search result indicated the role is no longer accepting applications.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-12",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Skipped row from prior filtering; no exact salary retained from visible source data.",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "closed",
+      "status_source": "LinkedIn",
+      "status_confidence": "high",
+      "availability_notes": "LinkedIn-visible status indicated the role is no longer accepting applications; no exact deadline was displayed."
+    },
+    {
+      "job_id": "13",
+      "status": "skipped",
+      "skip_reason": "seniority_mismatch",
+      "job_title": "Business Analyst",
+      "company": "Sample Recruiting Network",
+      "location": "United States",
+      "work_mode": "unknown",
+      "seniority": "mid-senior",
+      "deadline": "Not disclosed",
+      "notes": "LinkedIn listing metadata showed Mid-Senior level.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-13",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Skipped row from prior filtering; no exact salary retained from visible source data.",
+      "deadline_source": "Not disclosed",
+      "deadline_confidence": "none",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "unknown",
+      "status_source": "Unknown",
+      "status_confidence": "none",
+      "availability_notes": "Skipped for user-preference filtering before deep availability verification; no deadline was retained from visible source data."
+    },
+    {
+      "job_id": "14",
+      "status": "skipped",
+      "skip_reason": "closed_or_expired",
+      "job_title": "Business Analyst - Entry Level",
+      "company": "Example Consulting Group",
+      "location": "Charleston, SC",
+      "work_mode": "onsite/unknown",
+      "seniority": "entry-level",
+      "deadline": "2025-10-03",
+      "notes": "Listing stated the application period ended October 3, 2025, which is before 2026-05-09.",
+      "source_url": "https://example.com/jobs/sample-business-analyst-14",
+      "salary": "Not disclosed",
+      "salary_source": "Not disclosed",
+      "salary_confidence": "none",
+      "salary_notes": "Skipped row from prior filtering; no exact salary retained from visible source data.",
+      "deadline_source": "LinkedIn",
+      "deadline_confidence": "high",
+      "last_verified_at": "2026-05-10",
+      "posting_status": "expired",
+      "status_source": "LinkedIn",
+      "status_confidence": "high",
+      "availability_notes": "Visible listing stated an application deadline of 2025-10-03, which is before the report date; skipped as closed_or_expired."
+    }
+  ],
+  "scoring_policy": {
+    "version": "strict-evidence-gated-2026-05-10",
+    "salary_policy": "Use exact visible public salary only; otherwise Not disclosed. Missing salary does not reduce fit score.",
+    "caps": [
+      "Unclear employer/staffing/training/repost model caps fit_score at 69 unless verified.",
+      "Onsite/location mismatch or unverified onsite feasibility caps fit_score at 69.",
+      "Missing core tools, BA deliverables, or domain experience caps fit_score at 79.",
+      "85+ requires direct resume evidence for at least 3 core requirements and no major caveat."
+    ]
+  },
+  "salary_policy": {
+    "version": "external-career-page-official-first-2026-05-10",
+    "priority": [
+      "LinkedIn visible text",
+      "Company careers / ATS",
+      "public job board posting",
+      "Not disclosed"
+    ],
+    "allowed_sources": [
+      "LinkedIn",
+      "Company careers page",
+      "Official ATS",
+      "Public job board",
+      "Not disclosed"
+    ],
+    "confidence_values": [
+      "high",
+      "medium",
+      "low",
+      "none"
+    ],
+    "rule": "Use exact visible public salary only. Prefer official sources. Public job boards are allowed only for clearly matched postings. Do not infer or use salary estimates."
+  },
+  "availability_policy": {
+    "version": "status-first-deadline-policy-2026-05-10",
+    "rule": "Missing deadline does not imply closed. Use Not disclosed for absent deadlines and record posting_status, source, confidence, verification date, and availability notes.",
+    "status_values": [
+      "open",
+      "closed",
+      "expired",
+      "unknown"
+    ],
+    "source_priority": [
+      "LinkedIn visible status",
+      "Company careers / ATS",
+      "public job board posting",
+      "Unknown"
+    ]
+  }
+}

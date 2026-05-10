@@ -1,0 +1,10 @@
+reports/
+~$*.xlsx
+*.tmp
+*.log
+*.docx
+*.pdf
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn JD Batch Analyzer"
+  short_description: "Analyze and filter LinkedIn JDs, score fit strictly, and create XLSX reports with salary and availability fields."
+  default_prompt: "Use $analyze-linkedin-jd to analyze these job descriptions against my resume/background, filter closed or mismatched roles, and generate an XLSX summary."
